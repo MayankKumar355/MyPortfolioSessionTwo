@@ -25,6 +25,13 @@ import meta from "./company/meta.png";
 import shopify from "./company/shopify.png";
 import starbucks from "./company/starbucks.png";
 import tesla from "./company/tesla.png";
+import invent from "./company/invent.png";
+import freelancer from "./company/freelancer.png";
+import flutter from "./company/flutter.png";
+import lalingo from "./company/lalingo.png";
+import Blinkit from "./company/blinkit.png";
+
+
 
 import carrent from "./carrent.png";
 import jobit from "./jobit.png";
@@ -56,6 +63,11 @@ export {
   shopify,
   starbucks,
   tesla,
+  invent,
+  freelancer,
+  lalingo,
+  Blinkit,
+  flutter,
   carrent,
   jobit,
   tripguide,

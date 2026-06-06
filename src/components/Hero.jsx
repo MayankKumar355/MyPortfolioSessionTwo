@@ -16,12 +16,15 @@ const Hero = () => {
 
         <div>
           <h1 className={`${styles.heroHeadText} text-white`}>
-            Hi, I'm <span className='text-[#915EFF]'>Adrian</span>
+            Hi, I'm <span className='text-[#915EFF]'>Mayank
+              
+            </span>
           </h1>
           <p className={`${styles.heroSubText} mt-2 text-white-100`}>
-            I develop 3D visuals, user <br className='sm:block hidden' />
-            interfaces and web applications
-          </p>
+            A Flutter developer builds high-quality, cross-platform mobile
+             applications for both Android and iOS using a single codebase. <br className='sm:block hidden' />
+They integrate these apps with robust backend systems built on Node.js and Express.js to
+ handle data, authentication, and server-side logic seamlessly.          </p>
         </div>
       </div>
 

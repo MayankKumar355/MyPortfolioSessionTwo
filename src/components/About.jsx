@@ -47,11 +47,13 @@ const About = () => {
         variants={fadeIn("", "", 0.1, 1)}
         className='mt-4 text-secondary text-[17px] max-w-3xl leading-[30px]'
       >
-        I'm a skilled software developer with experience in TypeScript and
-        JavaScript, and expertise in frameworks like React, Node.js, and
-        Three.js. I'm a quick learner and collaborate closely with clients to
-        create efficient, scalable, and user-friendly solutions that solve
-        real-world problems. Let's work together to bring your ideas to life!
+      Highly motivated and detail-oriented Junior 
+      Flutter Developer with a strong passion for
+       creating innovative and user-friendly mobile applications.
+        Proficient in Flutter and Dart for frontend development,
+         complemented by robust backend expertise in Node.js,
+          Express.js, and MongoDB. Strong problem-solving skills 
+          with a focus on building scalable, end-to-end solutions. Collaborative team player with excellent communication and time management skills, eager to contribute to the success of a dynamic and forward-thinking company.
       </motion.p>
 
       <div className='mt-20 flex flex-wrap gap-10'>
